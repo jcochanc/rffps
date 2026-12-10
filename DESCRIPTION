@@ -1,0 +1,12 @@
+Package: rffps
+Type: Package
+Title: Random Fourier Feature Propensity Scores
+Version: 0.1.0
+Authors@R: person("Jerson", "Cochancela", email = "jerson@brown.edu", role = c("aut", "cre"))
+Description: Estimates nonlinear propensity scores using random Fourier features
+    to approximate a radial basis function kernel and ridge logistic regression.
+    Provides treatment effect estimators, covariate balance diagnostics, and
+    matched-pair sensitivity analysis for observational studies.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: stats, graphics

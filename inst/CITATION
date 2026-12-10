@@ -1,0 +1,1 @@
+bibentry(bibtype = "Manual", title = "Random Fourier Feature Propensity Scores: Scalable Kernel-Based Estimation for Large Observational Studies", author = person("Jerson", "Cochancela"), year = "2026", note = "R package version 0.1.0 (pre-release)")

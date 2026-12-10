@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the following metadata."
+title: "Random Fourier Feature Propensity Scores: Scalable Kernel-Based Estimation for Large Observational Studies"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Cochancela
+    given-names: Jerson
+    email: jerson@brown.edu
+license: MIT
