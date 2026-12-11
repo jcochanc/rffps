@@ -231,18 +231,12 @@ $$
 
 The coefficients are estimated by minimising the ridge-penalised negative log-likelihood:
 
-$$
+```math
 (\hat\alpha_0,\hat\alpha)
-=
-\arg\min_{\alpha_0,\alpha}
-\left[
--\sum_{i=1}^{n}
-\left\{
-T_i\log(e_i)+(1-T_i)\log(1-e_i)
-\right\}
-+\frac{\lambda}{2}\|\alpha\|_2^2
-\right],
-$$
+= \arg\min_{\alpha_0,\alpha}
+\left[ -\sum_{i=1}^{n}\left\{T_i\log e_i+(1-T_i)\log(1-e_i)\right\}
++\frac{\lambda}{2}\|\alpha\|_2^2 \right]
+```
 
 where
 
